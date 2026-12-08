@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "slot": 1,
+      "name": "Web Page",
+      "available": true,
+      "firmware": "/firmware/1.bin",
+      "sha256": "C304BAEED2BC336EF51997948E6921CF9DD83AAF2F08FA478541B1CC4886A95B"
+    },
+    {
+      "slot": 2,
+      "name": "Welcome New Project",
+      "available": false,
+      "firmware": "",
+      "sha256": ""
+    },
+    {
+      "slot": 3,
+      "name": "Welcome New Project",
+      "available": false,
+      "firmware": "",
+      "sha256": ""
+    },
+    {
+      "slot": 4,
+      "name": "Welcome New Project",
+      "available": false,
+      "firmware": "",
+      "sha256": ""
+    },
+    {
+      "slot": 5,
+      "name": "Welcome New Project",
+      "available": false,
+      "firmware": "",
+      "sha256": ""
+    },
+    {
+      "slot": 6,
+      "name": "Welcome New Project",
+      "available": false,
+      "firmware": "",
+      "sha256": ""
+    }
+  ]
+}
